@@ -22,4 +22,4 @@ print(columns)
 print(sales_data)
 
 sales_df = spark.createDataFrame(sales_data, columns)
-sales_df.show(5)
+sales_df.show(1)
